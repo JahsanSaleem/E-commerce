@@ -22,7 +22,7 @@ public class GoogleLoginConfig {
     ClientRegistrationRepository googleRegistration(
             @Value("${store.google.client-id}") String id,
             @Value("${store.google.client-secret}") String secret,
-            @Value("${store.google.redirect-uri:http://localhost:8081/login/oauth2/code/google}") String redirect) {
+            @Value("${store.google.redirect-uri:http://localhost:8082/login/oauth2/code/google}") String redirect) {
         if (id.isBlank() || secret.isBlank()) throw new IllegalArgumentException("Google client credentials are required");
         return new InMemoryClientRegistrationRepository(CommonOAuth2Provider.GOOGLE.getBuilder("google")
                 .clientId(id).clientSecret(secret).redirectUri(redirect).scope("openid", "profile", "email").build());
