@@ -4,7 +4,7 @@ Google login uses Spring Security's OAuth authorization-code / OpenID Connect fl
 
 ## Local activation
 
-In Google Auth Platform, create a **Web application** OAuth client. Set the frontend origin to `http://localhost:5173` and the authorized redirect URI to exactly `http://localhost:8081/login/oauth2/code/google`. Configure branding and the audience appropriate to your users. If the client is in testing, add the accounts you intend to test where Google requires test users.
+In Google Auth Platform, create a **Web application** OAuth client. Set the frontend origin to `http://localhost:5173` and the authorized redirect URI to exactly `http://localhost:8082/login/oauth2/code/google`. Configure branding and the audience appropriate to your users. If the client is in testing, add the accounts you intend to test where Google requires test users.
 
 Edit the ignored `backend/src/main/resources/application-local.properties` file. Uncomment and fill these fields at the bottom:
 
@@ -12,7 +12,7 @@ Edit the ignored `backend/src/main/resources/application-local.properties` file.
 store.google.enabled=true
 store.google.client-id=YOUR_CLIENT_ID.apps.googleusercontent.com
 store.google.client-secret=YOUR_CLIENT_SECRET
-store.google.redirect-uri=http://localhost:8081/login/oauth2/code/google
+store.google.redirect-uri=http://localhost:8082/login/oauth2/code/google
 store.google.frontend-url=http://localhost:5173
 ```
 

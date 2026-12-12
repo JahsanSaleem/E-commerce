@@ -11,7 +11,7 @@ Requirements: Java 17+, Node compatible with Vite 8 (Node 22.12+ or 24), MySQL a
 3. For an existing installation, back up the fork database and apply the relevant full filenames in `backend/db/migrations/` in the feature order documented in [Deployment](docs/DEPLOYMENT.md) against ECOM. For a fresh development database, Hibernate creates tables. Never run these scripts against the college database.
 4. From `backend`, run `bash mvnw spring-boot:run`.
 5. From `frontend`, run `npm ci`, then `npm run dev -- --port 5173 --strictPort`.
-6. Open http://localhost:5173. Backend runs on 8081.
+6. Open http://localhost:5173. Backend runs on 8082 so the college backend can keep using 8081.
 
 Local demo startup creates `admin@mustafa.com` / `admin` only if that email is absent. Existing accounts/passwords are preserved. Production disables this default initializer; see deployment instructions.
 
@@ -41,6 +41,7 @@ From `frontend`: `npm run build` and `npm run lint`.
 - [Four main workflows](docs/WORKFLOWS.md)
 - [Verification evidence](docs/VERIFICATION.md)
 - [Deployment and database upgrades](docs/DEPLOYMENT.md)
+- [Free demo hosting walkthrough](docs/FREE_HOSTING.md)
 - [Development plan](docs/DEVELOPMENT_PLAN.md)
 - Editable UML sources: `docs/uml/` (PlantUML).
 
